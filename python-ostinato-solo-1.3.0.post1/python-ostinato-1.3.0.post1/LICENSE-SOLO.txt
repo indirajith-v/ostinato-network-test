@@ -1,0 +1,111 @@
+Python-Ostinato Solo License
+Version 1.0
+
+                     END USER LICENSE AGREEMENT
+
+     PLEASE READ THE TERMS AND CONDITIONS OF THIS LICENSE AGREEMENT
+     ("AGREEMENT") CAREFULLY BEFORE USING THE WORK (AS DEFINED BELOW).
+     BY INSTALLING AND USING THE SOFTWARE, YOU ARE CONFIRMING YOUR
+     ACCEPTANCE OF THE SOFTWARE AND AGREEING TO BECOME BOUND BY THE
+     TERMS OF THIS AGREEMENT.
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 12 of this document.
+
+      "Licensor" shall mean: Srivats P.
+
+      "You" (or "Your") shall mean: The customer, either as an
+      individual or, if purchased or otherwise acquired by or for an
+      entity, as an entity
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License.
+
+   2. General Use. This Agreement grants you a non-exclusive, non-
+      transferable, limited license to the use rights for the Work
+      subject to the terms and conditions in this Agreement. The Work
+      is licensed, not sold.
+
+   3. Restricted Use. You shall not (and shall not allow any third party
+      to): (a) decompile, disassemble, or otherwise reverse engineer the
+      Work or attempt to reconstruct or discover any source code,
+      underlying ideas, algorithms, file formats or programming
+      interfaces of the Work by any means whatsoever (except and only to
+      the extent that applicable law prohibits or restricts reverse
+      engineering restrictions); (b) distribute, sell, sublicense, rent,
+      lease or use the Work for time sharing, hosting, service provider
+      or like purposes, except as expressly permitted under this
+      Agreement; (c) make copies except for archival purposes (d)
+      redistribute the Work as a whole or as part of another product
+      with or without modifications (e) remove any product
+      identification, proprietary, copyright or other notices contained
+      in the Work; (f) modify any part of the Work, create a derivative
+      work of any part of the Work
+
+   4. Ownership. Notwithstanding anything to the contrary contained
+      herein, except for the limited license rights expressly provided
+      herein, the Licensor will retain all rights, title and interest
+      (including, without limitation, all patent, copyright, trademark,
+       trade secret and other intellectual property rights) in and to the
+      Software and all copies,modifications and derivative works thereof
+      (including any changes which incorporate any of your ideas, feedback
+       or suggestions). You acknowledge that you are obtaining only a
+      limited license right to the Software, and that irrespective of any
+      use of the words "purchase", "sale" or like terms hereunder no
+      ownership rights are being conveyed to you under this Agreement or
+      otherwise.
+
+   5. Redistribution. You may not make copies or redistribute the Work
+      in any form or manner under any circumstances without the written
+      consent by the Licensor
+
+   6. Sublicensing. The licenses granted in Section 2 and 3 do not
+      permit You to sublicense.
+
+   7. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work.
+
+   8. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   9. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall the Licensor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if the Licensor
+      has been advised of the possibility of such damages.
+
+  10. Upgrades and updates. Newer versions of the Work may be provided
+      at the sole discretion of the Licensor.
+
+  11. Support. Support will be provided via email over the Ostinato
+      community mailing list only. No support will be provided over
+      phone or private email.
+
+  12. Governing Law and Jurisdiction. This Agreement is governed by the
+      laws of the state of Karnataka, India without regard to conflicts
+      of laws provisions thereof, and without regard to the United
+      Nations Convention on the International Sale of Goods or the
+      Uniform Computer Information Transactions Act, as currently enacted
+      by any jurisdiction or as may be codified or amended from time to
+      time by any jurisdiction. The jurisdiction and venue for actions
+      related to the subject matter hereof shall be the state of
+      Karnataka, India located in Bangalore, Karnataka, and both parties
+      hereby submit to the personal jurisdiction of such courts.
+
+   END OF TERMS AND CONDITIONS

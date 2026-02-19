@@ -1,0 +1,25 @@
+Metadata-Version: 2.1
+Name: python-ostinato
+Version: 1.3.0.post1
+Summary: python-ostinato provides python bindings for the Ostinato network packet/traffic generator and analyzer
+Home-page: http://ostinato.org
+Author: Srivats P
+Author-email: pstavirs@ostinato.org
+License: proprietary
+Platform: Any
+Classifier: Development Status :: 4 - Beta
+Classifier: Programming Language :: Python :: 2.7
+Classifier: Programming Language :: Python :: 3.3
+Classifier: Intended Audience :: Telecommunications Industry
+Classifier: License :: Other/Proprietary License
+Classifier: Topic :: Software Development :: Testing :: Traffic Generation
+Classifier: Topic :: System :: Networking
+
+===============
+python-ostinato
+===============
+python-ostinato provides python bindings for Ostinato.
+
+Ostinato is a network packet/traffic generator and analyzer. It aims to be "Wireshark in Reverse" and become complementary to Wireshark.
+
+Documentation is available at https://apiguide.ostinato.org
